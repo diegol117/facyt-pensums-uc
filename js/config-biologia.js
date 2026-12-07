@@ -62,7 +62,7 @@ window.CAREER_CONFIG = {
       name: "Cuarto Semestre",
       subjects: [
         { code: "BAO401", name: "Biología Celular", theory: 3, practice: 0, lab: 3, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO301" },
-        { code: "BAO402", name: "Genética", theory: 6, practice: 0, lab: 6, totalHours: 12, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO302" },
+        { code: "BAO402", name: "Genética", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO302" },
         { code: "BAO403", name: "Bioestadística I", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 6, classification: "T", type: "Propia", isRequirement: false, prereq: "No tiene" },
         { code: "TAO205", name: "Inglés Instrumental", theory: 1, practice: 5, lab: 0, totalHours: 6, uc: 6, classification: "P", type: "Afín", isRequirement: false, prereq: "No tiene" },
         { code: "TRO301", name: "Apreciación Cultural", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio de Formación Integral (20 horas). Adscrito: Dir. de Extensión (Coor. de Cultura).", prereq: "No tiene" }
@@ -75,7 +75,7 @@ window.CAREER_CONFIG = {
         { code: "BAO501", name: "Biología Vegetal", theory: 3, practice: 0, lab: 3, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "No tiene" },
         { code: "BAO502", name: "Biología Animal", theory: 2, practice: 0, lab: 4, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "No tiene" },
         { code: "BAO503", name: "Bioestadística II", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Propia", isRequirement: false, prereq: "BAO403" },
-        { code: "BAO504", name: "Ecología General I", theory: 6, practice: 0, lab: 6, totalHours: 12, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO403" },
+        { code: "BAO504", name: "Ecología General I", theory: 3, practice: 3, lab: 0, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO403" },
         { code: "BRO501", name: "Taller de Man. de Datos y Herram. de Soft.", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 1 semana. 40h (10 teóricas y 20 prácticas).", prereq: "No tiene" }
       ]
     },
@@ -85,7 +85,7 @@ window.CAREER_CONFIG = {
       subjects: [
         { code: "BAO601", name: "Fisiología Vegetal", theory: 2, practice: 0, lab: 4, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO501" },
         { code: "BAO602", name: "Fisiología Animal", theory: 2, practice: 0, lab: 4, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO502" },
-        { code: "BAO603", name: "Ecología General II", theory: 6, practice: 0, lab: 6, totalHours: 12, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO504" },
+        { code: "BAO603", name: "Ecología General II", theory: 3, practice: 3, lab: 0, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO504" },
         { code: "TAO601", name: "Ciencia, Tecnología y Sociedad", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Afín", isRequirement: false, prereq: "Haber aprobado hasta el 5to. Semestre" }
       ]
     },
@@ -105,15 +105,15 @@ window.CAREER_CONFIG = {
         { code: "BAO801", name: "Laboratorio de Biotecnología", theory: 0, practice: 0, lab: 6, totalHours: 6, uc: 6, classification: "P", type: "Propia", isRequirement: false, prereq: "BAO701" },
         { code: "BAO802", name: "Filosofía de la Ciencia", theory: 3, practice: 0, lab: 0, totalHours: 3, uc: 3, classification: "T", type: "Propia", isRequirement: false, prereq: "No tiene" },
         { code: "BAO803", name: "Laboratorio Avanzado", theory: 0, practice: 0, lab: 6, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Haber aprobado hasta el 6to. Semestre" },
-        { code: "BAE801", name: "Electiva I", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Aprobar hasta el 6to. Semestre" }
+        { code: "BAE801", name: "Electiva I", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Aprobar hasta el 6to. Semestre" }
       ]
     },
     {
       semester: 9,
       name: "Noveno Semestre",
       subjects: [
-        { code: "BAE901", name: "Electiva II", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
-        { code: "BAE902", name: "Electiva III", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
+        { code: "BAE901", name: "Electiva II", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
+        { code: "BAE902", name: "Electiva III", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
         { code: "BRO902", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Unidad curricular OPCIONAL.", prereq: "Aprobar hasta el 6to. Semestre" },
         { code: "BRO901", name: "Proyecto de Trab. Especial de Grado", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio (8 h/s). Prela a TEG.", prereq: "Haber aprobado hasta el 7mo. Semestre" }
       ]
@@ -122,7 +122,7 @@ window.CAREER_CONFIG = {
       semester: 10,
       name: "Décimo Semestre",
       subjects: [
-        { code: "BAE101", name: "Electiva IV", theory: 2, practice: 0, lab: 4, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
+        { code: "BAE101", name: "Electiva IV", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
         { code: "BRO101", name: "Trabajo Especial de Grado (TEG)", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio (16 h/s).", prereq: "BRO901" }
       ]
     }
