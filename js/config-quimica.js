@@ -86,13 +86,13 @@ window.CAREER_CONFIG = {
         { code: "QAO603", name: "Lab. Química Orgánica I", theory: 0, practice: 0, lab: 5, totalHours: 5, uc: 5, classification: "P", type: "Propia", isRequirement: false, prereq: "QAO501" },
         { code: "QAO604", name: "Fisicoquímica II", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Propia", isRequirement: false, prereq: "QAO504" },
         { code: "QAO605", name: "Tecnología Química I", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Propia", isRequirement: false, prereq: "QAO505 y QAO504" },
-        { code: "TAO601", name: "Ciencia, Tecnología y Sociedad", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Afín", isRequirement: false, prereq: "Haber aprobado hasta el 5to. semestre" }
-      ]
+]
     },
     {
       semester: 7,
       name: "Séptimo Semestre",
       subjects: [
+        { code: "TAO601", name: "Ciencia, Tecnología y Sociedad", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Afín", isRequirement: false, prereq: "Haber aprobado hasta el 5to. semestre" },
         { code: "QAO701", name: "Lab. de Química Inorgánica", theory: 0, practice: 0, lab: 5, totalHours: 5, uc: 5, classification: "P", type: "Propia", isRequirement: false, prereq: "QAO503 y QAO602" },
         { code: "QAO702", name: "Lab. de Química Orgánica II", theory: 0, practice: 0, lab: 5, totalHours: 5, uc: 5, classification: "P", type: "Propia", isRequirement: false, prereq: "QAO603 y QAO601" },
         { code: "QAO703", name: "Tecnología Química II", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Propia", isRequirement: false, prereq: "QAO605 y QAO604" },
