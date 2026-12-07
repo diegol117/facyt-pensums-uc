@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pensum Universitario - FACYT UC</title>
+  <title>Pensum y Prelaciones - FACYT UC</title>
 
   <!-- SEO Básico y Canonical -->
   <meta name="description"
-    content="Simulador interactivo de pensum y avance curricular para las licenciaturas de FACYT - Universidad de Carabobo. Consulta asignaturas, unidades crédito, horas semanales y descarga el pensum en PDF o Excel." />
+    content="Consulta el pensum y prelaciones de tu carrera en FACYT - Universidad de Carabobo. Revisa requisitos previos, asignaturas, unidades crédito y simula tu avance en PDF o Excel." />
   <meta name="keywords"
-    content="pensum universitario, FACYT, Universidad de Carabobo, unidades credito, simulador curricular, carga horaria, Diego Linares" />
+    content="pensum y prelaciones, prelaciones FACYT, pensum universitario, FACYT, Universidad de Carabobo, unidades credito, simulador curricular, carga horaria, Diego Linares" />
   <meta name="author" content="Diego Linares" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://diegol117.github.io/facyt-pensums-uc/simulador.html" />
@@ -18,29 +18,29 @@
   <!-- Open Graph / Redes Sociales -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_VE" />
-  <meta property="og:site_name" content="Simulador Curricular FACYT UC" />
-  <meta property="og:title" content="Pensum Universitario - FACYT UC" />
+  <meta property="og:site_name" content="Pensums y Prelaciones FACYT UC" />
+  <meta property="og:title" content="Pensum y Prelaciones - FACYT UC" />
   <meta property="og:description"
-    content="Calcula tus unidades crédito aprobadas, filtra materias por semestre o tipo y exporta o importa tu avance curricular en Excel." />
+    content="Consulta pensum y prelaciones, requisitos previos, unidades crédito y gestiona tu avance curricular en Excel o PDF." />
   <meta property="og:url" content="https://diegol117.github.io/facyt-pensums-uc/simulador.html" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pensum Universitario - FACYT UC" />
+  <meta name="twitter:title" content="Pensum y Prelaciones - FACYT UC" />
   <meta name="twitter:description"
-    content="Gestiona tu avance académico y consulta los planes de estudio de FACYT - Universidad de Carabobo." />
+    content="Consulta pensum y prelaciones y gestiona tu avance académico en FACYT - Universidad de Carabobo." />
 
   <!-- Datos Estructurados (JSON-LD) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "Simulador de Pensum Universitario FACYT UC",
+      "name": "Simulador de Pensum y Prelaciones FACYT UC",
       "url": "https://diegol117.github.io/facyt-pensums-uc/simulador.html",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Web",
       "inLanguage": "es",
-      "description": "Simulador interactivo de avance curricular, cálculo de unidades crédito y descarga de pensums para la Facultad Experimental de Ciencias y Tecnología (FACYT) de la Universidad de Carabobo.",
+      "description": "Plataforma interactiva para consultar pensum y prelaciones, calcular unidades crédito y simular el avance curricular en la Facultad Experimental de Ciencias y Tecnología (FACYT) de la Universidad de Carabobo.",
       "author": {
         "@type": "Person",
         "name": "Diego Linares",
@@ -158,13 +158,13 @@
           </div>
           <div>
             <div class="flex items-center gap-2">
-              <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Simulador Curricular</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Pensum y Prelaciones</span>
               <span id="progress-badge"
                 class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
                 0% Completado
               </span>
             </div>
-            <p class="text-xs text-slate-400">Haz clic en el check de cada materia para marcarla como aprobada</p>
+            <p class="text-xs text-slate-400">Consulta prelaciones y haz clic en el check de cada materia para marcarla como aprobada</p>
           </div>
         </div>
 
@@ -214,8 +214,8 @@
             Reiniciar
           </button>
 
-          <a id="btn-download-pdf" href="#" download aria-label="Descargar pensum oficial en PDF"
-            title="Descargar PDF del pensum"
+          <a id="btn-download-pdf" href="#" download aria-label="Descargar pensum y prelaciones en PDF"
+            title="Descargar PDF del pensum y prelaciones"
             class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/40 transition text-xs font-semibold flex items-center gap-1.5 shadow-sm">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -281,16 +281,12 @@
         </div>
 
         <div
-          class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-2.5 shrink-0 bg-slate-950/60 p-4 rounded-xl border border-slate-800/80">
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 shrink-0 bg-slate-950/60 p-4 rounded-xl border border-slate-800/80">
           <div class="flex items-center justify-between gap-6">
             <span class="text-xs text-slate-400 uppercase tracking-wider">Código C.N.U.</span>
             <span id="meta-cnu" class="font-mono font-bold text-sm text-cyan-300"></span>
           </div>
-          <div
-            class="flex items-center justify-between gap-6 border-t sm:border-t-0 lg:border-t border-slate-800/80 pt-2 sm:pt-0 lg:pt-2">
-            <span class="text-xs text-slate-400 uppercase tracking-wider">Cohorte</span>
-            <span id="meta-cohort" class="font-mono font-bold text-sm text-indigo-300"></span>
-          </div>
+
           <div
             class="flex items-center justify-between gap-6 border-t sm:border-t-0 lg:border-t border-slate-800/80 pt-2 sm:pt-0 lg:pt-2">
             <span class="text-xs text-slate-400 uppercase tracking-wider">Aprobación C.U.</span>
@@ -458,37 +454,36 @@
 
   <!-- Cargador dinámico para GitHub Pages -->
   <script>
-      (function () {
-        const VALID_CAREERS = {
-          matematica: "./js/config-matematica.js",
-          fisica: "./js/config-fisica.js",
-          quimica: "./js/config-quimica.js",
-          biologia: "./js/config-biologia.js",
-          computacion: "./js/config-computacion.js"
-        };
+    (function () {
+      const VALID_CAREERS = {
+        matematica: "./js/config-matematica.js",
+        fisica: "./js/config-fisica.js",
+        quimica: "./js/config-quimica.js",
+        biologia: "./js/config-biologia.js",
+        computacion: "./js/config-computacion.js"
+      };
 
-        const params = new URLSearchParams(window.location.search);
-        const careerKey = (params.get("carrera") || "").toLowerCase().trim();
+      const params = new URLSearchParams(window.location.search);
+      const careerKey = (params.get("carrera") || "").toLowerCase().trim();
 
-        if (!VALID_CAREERS[careerKey]) {
-          window.location.replace("./index.html");
-          return;
-        }
+      if (!VALID_CAREERS[careerKey]) {
+        window.location.replace("./index.html");
+        return;
+      }
 
-        const configScript = document.createElement("script");
-        configScript.src = VALID_CAREERS[careerKey];
-        configScript.onload = function () {
-          const coreScript = document.createElement("script");
-          coreScript.src = "./js/simulator-core.js";
-          document.body.appendChild(coreScript);
-        };
-        configScript.onerror = function () {
-          window.location.replace("./index.html");
-        };
-        document.body.appendChild(configScript);
-      })();
+      const configScript = document.createElement("script");
+      configScript.src = VALID_CAREERS[careerKey];
+      configScript.onload = function () {
+        const coreScript = document.createElement("script");
+        coreScript.src = "./js/simulator-core.js";
+        document.body.appendChild(coreScript);
+      };
+      configScript.onerror = function () {
+        window.location.replace("./index.html");
+      };
+      document.body.appendChild(configScript);
+    })();
   </script>
 </body>
 
 </html>
-```[cite: 19]

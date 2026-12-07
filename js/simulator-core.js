@@ -27,7 +27,7 @@
   const validSubjectsMap = new Map();
   curriculumData.forEach(sem => {
     sem.subjects.forEach(sub => {
-      validSubjectsMap.set(sub.code, {
+      validSubjectsMap.set(sub.code.toUpperCase(), {
         ...sub,
         semester: sem.semester,
         semesterName: sem.name
@@ -81,17 +81,33 @@
   const modalBody = document.getElementById("modal-body");
   const xlsxFileInput = document.getElementById("xlsx-file-input");
 
+  // Resuelve códigos de prelación a nombres de asignaturas o devuelve "No tiene"
+  function formatPrereqText(subject) {
+    const raw = (subject && subject.prereq ? String(subject.prereq) : "").trim();
+    if (!raw || /^(no posee|no tiene|ninguna|-)$/i.test(raw)) {
+      return "No tiene";
+    }
+
+    const resolved = raw.replace(/\b[A-Z]{2,4}\d{3}\b/gi, (match) => {
+      const code = match.toUpperCase();
+      const found = validSubjectsMap.get(code);
+      return found ? found.name : match;
+    });
+
+    return resolved.trim() || "No tiene";
+  }
+
   // Hidratar textos institucionales y métricas estáticas desde la configuración
   function hydrateCareerMetadata() {
     const inst = config.institution;
     const careerTitleFull = `${inst.degreeName} ${inst.careerTitle}`;
-    document.title = `Pensum ${careerTitleFull} - ${inst.university}`;
+    document.title = `${careerTitleFull} — Pensum y Prelaciones | ${inst.university}`;
 
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
         "content",
-        `Simulador de avance curricular para ${careerTitleFull} (${inst.university}, FACYT). ${inst.description} Total: ${globalTotals.totalUC} U.C. en ${globalTotals.semesters} semestres.`
+        `Pensum y prelaciones de ${careerTitleFull} (${inst.university}, FACYT): requisitos previos, asignaturas, U.C. y horas. ${inst.description} Total: ${globalTotals.totalUC} U.C. en ${globalTotals.semesters} semestres.`
       );
     }
 
@@ -122,7 +138,6 @@
     setText("meta-career-title", inst.careerTitle);
     setText("meta-description", inst.description);
     setText("meta-cnu", inst.cnuCode);
-    setText("meta-cohort", inst.cohort);
     setText("meta-approval", inst.approval);
     setText("meta-semesters-count", globalTotals.semesters);
     setText("meta-total-uc", globalTotals.totalUC);
@@ -273,7 +288,7 @@
 
     const row1 = Array(11).fill({ v: "", s: subtitleStyle });
     row1[0] = {
-      v: `Control de Avance Curricular (C.N.U. ${inst.cnuCode} | Cohorte ${inst.cohort}) • Fecha: ${exportDate}`,
+      v: `Pensum y Prelaciones — Control de Avance Curricular (C.N.U. ${inst.cnuCode} | Fecha: ${exportDate})`,
       s: subtitleStyle
     };
     row1[10] = { v: EXPORT_SCHEMA_SIGNATURE, s: metaSignatureStyle };
@@ -539,6 +554,7 @@
   function openSubjectModal(subject, semesterName) {
     const isApproved = state.approvedCodes.has(subject.code);
     const badgeStyle = getTypeBadgeStyle(subject.type);
+    const prereqText = formatPrereqText(subject);
 
     modalBody.innerHTML = `
       <div class="flex items-center gap-2 mb-2">
@@ -552,6 +568,11 @@
 
       <h2 class="text-xl sm:text-2xl font-bold text-white mb-1">${subject.name}</h2>
       <p class="text-xs text-slate-400 mb-5">${semesterName} • Clasificación: <strong class="text-slate-200">${subject.classification}</strong></p>
+
+      <div class="flex items-center justify-between bg-slate-900/70 px-4 py-3 rounded-xl border border-slate-800/80 mb-4 text-sm gap-3">
+        <span class="font-mono font-bold uppercase text-xs text-cyan-400 shrink-0">PRELACIÓN:</span>
+        <span class="font-semibold text-white text-right">${prereqText}</span>
+      </div>
 
       ${subject.isRequirement ? `
         <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4 mb-5">
@@ -642,6 +663,7 @@
       const subjectsHTML = filteredSubjects.map(sub => {
         const isApproved = state.approvedCodes.has(sub.code);
         const badgeStyle = getTypeBadgeStyle(sub.type);
+        const prereqText = formatPrereqText(sub);
 
         return `
           <div
@@ -679,9 +701,14 @@
               </button>
             </div>
 
-            <h4 class="text-sm font-semibold text-white group-hover:text-cyan-300 transition leading-snug mb-2.5">
+            <h4 class="text-sm font-semibold text-white group-hover:text-cyan-300 transition leading-snug mb-2">
               ${sub.name}
             </h4>
+
+            <div class="text-[11px] text-slate-300 bg-slate-950/50 border border-slate-800/80 rounded-lg px-2.5 py-1.5 mb-2.5 leading-snug">
+              <span class="font-mono font-bold uppercase tracking-wider text-cyan-400">PRELACIÓN:</span>
+              <span class="text-slate-200">${prereqText}</span>
+            </div>
 
             ${sub.isRequirement ? `
               <p class="text-xs text-amber-200/80 bg-amber-500/10 border border-amber-500/20 rounded-lg px-2.5 py-1.5 leading-relaxed">
