@@ -45,13 +45,14 @@
     curriculumData.forEach(sem => {
       sem.subjects.forEach(sub => {
         totalUC += Number(sub.uc) || 0;
-        totalHours += Number(sub.totalHours) || 0;
         totalSubjects += 1;
         if (Object.prototype.hasOwnProperty.call(typeCounts, sub.type)) {
           typeCounts[sub.type] += 1;
         }
       });
     });
+
+    totalHours = totalUC;
 
     return {
       semesters: curriculumData.length,
