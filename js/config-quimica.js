@@ -119,8 +119,8 @@ window.CAREER_CONFIG = {
         { code: "QAO902", name: "Química Industrial", theory: 6, practice: 0, lab: 0, totalHours: 6, uc: 6, classification: "T", type: "Propia", isRequirement: false, prereq: "QAO703" },
         { code: "QAE901", name: "Electiva III", theory: 4, practice: 0, lab: 0, totalHours: 4, uc: 4, classification: "T", type: "Propia", isRequirement: false, prereq: "Haber aprobado hasta el 6to. semestre" },
         { code: "QRO903", name: "Proyecto de TEG", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Prela a TEG.", prereq: "Haber aprobado hasta el 7mo. semestre" },
-        { code: "TRO901", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 12 semanas. Adscrito: Dir. de Extensión - Dpto. de Química.", prereq: "Haber aprobado hasta el 6to. semestre" },
-        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Req. obligatorio. Duración: 120 horas mín. Adscrito: Dir. de Extensión - Dpto. de Química.", prereq: "TAO601" }
+        { code: "TRO901", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 360 horas mín (12 o 24 semanas). Adscrito: Dir. de Extensión - Dpto. de Química.", prereq: "Haber aprobado hasta el 6to. semestre" },
+        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 120 horas mínimo. Adscrito: Dir. de Extensión - Dpto. de Química.", prereq: "TAO601" }
       ]
     },
     {

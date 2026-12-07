@@ -95,7 +95,7 @@ window.CAREER_CONFIG = {
       subjects: [
         { code: "BAO701", name: "Biotecnología", theory: 6, practice: 0, lab: 0, totalHours: 6, uc: 6, classification: "T/P", type: "Propia", isRequirement: false, prereq: "BAO601 y BAO602" },
         { code: "BAO702", name: "Evolución", theory: 6, practice: 0, lab: 0, totalHours: 6, uc: 6, classification: "T", type: "Propia", isRequirement: false, prereq: "BAO603" },
-        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Req. Obligatorio (120 horas mínimo). Adscrito: Dir. de Extensión – Dpto. de Biología.", prereq: "TAO601" }
+        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 120 horas mínimo. Adscrito: Dir. de Extensión – Dpto. de Biología.", prereq: "TAO601" }
       ]
     },
     {
@@ -114,8 +114,8 @@ window.CAREER_CONFIG = {
       subjects: [
         { code: "BAE901", name: "Electiva II", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
         { code: "BAE902", name: "Electiva III", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
-        { code: "BRO902", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Unidad curricular OPCIONAL.", prereq: "Aprobar hasta el 6to. Semestre" },
-        { code: "BRO901", name: "Proyecto de Trab. Especial de Grado", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio (8 h/s). Prela a TEG.", prereq: "Haber aprobado hasta el 7mo. Semestre" }
+        { code: "BRO902", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 360 horas mín (12 o 24 semanas). Adscrito: Dir. de Extensión - Dpto. de Biología", prereq: "Aprobar hasta el 6to. Semestre" },
+        { code: "BRO901", name: "Proyecto de Trab. Especial de Grado", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Prela a TEG.", prereq: "Haber aprobado hasta el 7mo. Semestre" }
       ]
     },
     {
@@ -123,7 +123,7 @@ window.CAREER_CONFIG = {
       name: "Décimo Semestre",
       subjects: [
         { code: "BAE101", name: "Electiva IV", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 4, classification: "T/P", type: "Propia", isRequirement: false, prereq: "Según las normas para la administración de las asignaturas electivas" },
-        { code: "BRO101", name: "Trabajo Especial de Grado (TEG)", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio (16 h/s).", prereq: "BRO901" }
+        { code: "BRO101", name: "Trabajo Especial de Grado (TEG)", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio.", prereq: "BRO901" }
       ]
     }
   ]

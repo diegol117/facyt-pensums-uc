@@ -103,7 +103,7 @@ window.CAREER_CONFIG = {
         { code: "CAO802", name: "Desarrollo de Aplicaciones Web", theory: 4, practice: 2, lab: 0, totalHours: 6, uc: 6, classification: "T", type: "Propia", isRequirement: false, prereq: "CAO702" },
         { code: "CAE801", name: "Electiva II", theory: 3, practice: 0, lab: 0, totalHours: 3, uc: 3, classification: "T", type: "Propia", isRequirement: false, prereq: "Haber aprobado hasta el 6to. Semestre" },
         { code: "CAE802", name: "Electiva III", theory: 3, practice: 0, lab: 0, totalHours: 3, uc: 3, classification: "T", type: "Propia", isRequirement: false, prereq: "Haber aprobado hasta el 6to. Semestre" },
-        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Req. Oblig.: 120 horas mínimo (8 horas x 15 semanas). Adscrito: Dir. de Extensión - Dpto. de Computación.", prereq: "TAO601" }
+        { code: "TRO701", name: "Servicio Comunitario", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 120 horas mínimo. Adscrito: Dir. de Extensión – Dpto. de Computación.", prereq: "TAO601" }
       ]
     },
     {
@@ -111,7 +111,7 @@ window.CAREER_CONFIG = {
       name: "Noveno Semestre",
       subjects: [
         { code: "CRO901", name: "Proyecto de Trabajo Especial de Grado", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Prela a TEG.", prereq: "Haber aprobado hasta el 7mo. Semestre" },
-        { code: "TRO901", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio: 40 horas x 12 semanas. Adscrito: Dir. de Extensión - Dpto. de Computación.", prereq: "Haber aprobado hasta el 6to. Semestre" }
+        { code: "TRO901", name: "Pasantía", theory: 0, practice: 0, lab: 0, totalHours: 0, uc: 0, classification: "Req.", type: "Requisito", isRequirement: true, reqDetails: "Requisito obligatorio. Duración: 360 horas mín (12 o 24 semanas). Adscrito: Dir. de Extensión - Dpto. de Computación.", prereq: "Haber aprobado hasta el 6to. Semestre" }
       ]
     },
     {
